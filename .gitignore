@@ -1,0 +1,4 @@
+upload.bat
+*-backups/
+*.lck
+fp-info-cache
