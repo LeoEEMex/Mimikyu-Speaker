@@ -1,11 +1,5 @@
-// ============================================================================
-//  Mimikyu Speaker - ESP32 DevKitC (A2DP sink -> PCM5102A DAC -> TPA3255 amp)
-//  Version for arduino-esp32 core 3.x : I2S output goes through the AudioTools
-//  library (Library Manager -> "audio-tools" by Phil Schatzmann).
-//  Other libraries: ESP32-A2DP (pschatzmann), TFT_eSPI.
-// ============================================================================
 #include <Arduino.h>
-#include "AudioTools.h"            // must come before BluetoothA2DPSink.h
+#include "AudioTools.h"            
 #include "BluetoothA2DPSink.h"
 #include <TFT_eSPI.h>
 
