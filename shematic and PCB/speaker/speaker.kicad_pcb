@@ -2853,7 +2853,7 @@
 		(at 142.24 115.57)
 		(tags "REC5A-0505SW/H2 ")
 		(property "Reference" "REC5A-0505SW/H2"
-			(at 5.08 19.05 270)
+			(at -5.08 19.05 270)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "7e5b9ab0-9cc4-4bb4-856e-729e49173209")
@@ -3187,7 +3187,7 @@
 			(uuid "632d8da2-6728-4bd9-8ac3-26b9764b9697")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Home/Desktop/Gabi/Speaker/shematics/symbols/ul_REC5A-0505SW-H2/StepFile-99.stp"
+		(model "C:/Users/Home/Desktop/Gabi/Speaker/shematic and PCB/symbols/ul_REC5A-0505SW-H2/StepFile-99.stp"
 			(offset
 				(xyz -2 -11.5 0)
 			)
@@ -8960,7 +8960,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "C:/Users/Home/Desktop/Gabi/Speaker/shematics/symbols/lm2596-model-for-kicad-1.snapshot.12/YAAJ_DCDC_StepDown_LM2596_PinHeaders_cp.step"
+		(model "C:/Users/Home/Desktop/Gabi/Speaker/shematic and PCB/symbols/lm2596-model-for-kicad-1.snapshot.12/YAAJ_DCDC_StepDown_LM2596_cp.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10032,7 +10032,7 @@
 		(descr "Through hole straight socket strip, 1x06, 2.54mm pitch, single row (from Kicad 4.0.7), script generated")
 		(tags "Through hole socket strip THT 1x06 2.54mm single row")
 		(property "Reference" "I2S PCM5102A DAC"
-			(at 14.045 6.53 90)
+			(at 33.87 7.53 0)
 			(layer "F.SilkS")
 			(uuid "d1ea8eb4-cd80-4247-bc36-2c8870811e88")
 			(effects
@@ -10309,10 +10309,10 @@
 				(xyz 1 1 1)
 			)
 			(rotate
-				(xyz 0 0 0)
+				(xyz -0 -0 -0)
 			)
 		)
-		(model "C:/Users/Home/Desktop/Gabi/Speaker/shematics/symbols/pcm5102-dac-audio-modul-1.snapshot.1/PCM5102_Modul_ksu_detail.step"
+		(model "C:/Users/Home/Desktop/Gabi/Speaker/shematic and PCB/symbols/pcm5102-dac-audio-modul-1.snapshot.1/PCM5102_Modul_ksu_detail.step"
 			(offset
 				(xyz -1.5 2.3 1.5)
 			)
@@ -11297,7 +11297,7 @@
 		(uuid "a029873d-90b6-48ee-b83e-51691d7127d9")
 		(at 142.48 77.64)
 		(property "Reference" "ESP-32 MINI"
-			(at -2.62 2.34 90)
+			(at 2.3 13.8 0)
 			(layer "F.SilkS")
 			(uuid "23fb1ba3-25fb-46a8-833c-08b3af87bc49")
 			(effects
@@ -11824,7 +11824,7 @@
 			(uuid "a8bd41cd-203b-4f12-8550-13b0253314c0")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Home/Desktop/Gabi/Speaker/shematics/symbols/ESP32-C3_SUPERMINI_TH/ESP32-C3_SUPERMINI_TH.step"
+		(model "C:/Users/Home/Desktop/Gabi/Speaker/shematic and PCB/symbols/ESP32-C3_SUPERMINI_TH/ESP32-C3_SUPERMINI_TH.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13529,7 +13529,7 @@
 				(xyz 0 0 0)
 			)
 		)
-		(model "C:/Users/Home/Desktop/Gabi/Speaker/shematics/symbols/lm2596-model-for-kicad-1.snapshot.12/YAAJ_DCDC_StepDown_LM2596_PinHeaders_cp.step"
+		(model "C:/Users/Home/Desktop/Gabi/Speaker/shematic and PCB/symbols/lm2596-model-for-kicad-1.snapshot.12/YAAJ_DCDC_StepDown_LM2596_cp.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15522,7 +15522,7 @@
 			(uuid "b3cee0d4-38ee-4f02-be4f-70401e270849")
 		)
 		(embedded_fonts no)
-		(model "C:/Users/Home/Desktop/Gabi/Speaker/shematics/symbols/ESP32-DEVKITC/ESP32-DEVKITC.step"
+		(model "C:/Users/Home/Desktop/Gabi/Speaker/shematic and PCB/symbols/ESP32-DEVKITC/ESP32-DEVKITC.step"
 			(offset
 				(xyz 0 0 4)
 			)
@@ -16748,7 +16748,7 @@
 		)
 	)
 	(gr_text "R   G   L"
-		(at 154.94 33.02 90)
+		(at 146.812 31.75 90)
 		(layer "F.SilkS")
 		(uuid "df3d7ebd-45bf-4859-990a-755c3eab422a")
 		(effects
