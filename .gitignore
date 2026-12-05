@@ -1,4 +1,5 @@
 upload.bat
+.gitattributes
 *-backups/
 *.lck
 fp-info-cache
