@@ -31,11 +31,8 @@
 #define BT_NAME  "Mimikyu Speaker"
 #define META_LEN 96
 
-// ---------------------------------------------------------------------------
-//  Button helper. Everything is inside the struct on purpose: the Arduino IDE
-//  auto-generates prototypes for normal functions and puts them ABOVE this
-//  struct, which breaks any function that takes a Btn as a parameter.
-// ---------------------------------------------------------------------------
+//-----------------------------------------------------------------------------------------------------------------------------
+
 struct Btn {
   uint8_t  pin;
   bool     down;        // debounced state (true = pressed)
@@ -74,7 +71,6 @@ struct Btn {
 Btn bVolUp(BTN_VOL_UP), bVolDown(BTN_VOL_DOWN), bPlay(BTN_PLAY_PAUSE),
     bNext(BTN_NEXT), bPrev(BTN_PREV), bBoost(BTN_BOOST);
 
-// ---------------------------------------------------------------------------
 I2SStream dacOut;                          // I2S output to the PCM5102A
 BluetoothA2DPSink a2dp_sink(dacOut);
 TFT_eSPI tft = TFT_eSPI();
