@@ -4,7 +4,7 @@ This is a Custom Bluetooth Speaker in the shape of Mimikyu with Reactive LED's. 
 # Schematic and PCB
 
 # Assembly
-[LED Reactivity](ESP-32-SumerMini/SetUp.md)
+[LED Reactivity](Code/ESP-32-SumerMini/SetUp.md)
 
 # CAD
 
