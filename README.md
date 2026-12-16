@@ -4,6 +4,11 @@ This is a Custom Bluetooth Speaker in the shape of Mimikyu with Reactive LED's. 
 # Schematic and PCB
 
 # Assembly
+1. First solder the pin headers on the components that are missing them so that they are easily soldered into the PCB.
+2. Solder every component onto the PCB (with the excpetion of the ESP-32 and the ESP-32-Supermini), even though the prinitng on the PCB should be easy to follow, if it results confusing, follow the PCB or schematic to guide u.
+3. Once everything is soldered upload the code into the ESP-32: 
+[ESP-32 code instructions](Code/ESP32/ESP32-instructions.md)
+4. 
 [LED Reactivity](Code/ESP-32-SumerMini/SetUp.md)
 
 # CAD
