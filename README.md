@@ -40,7 +40,7 @@ This is a Custom Bluetooth Speaker in the shape of Mimikyu with Reactive LED's. 
    2. Grab 2 ring terminals and put them on one end of each wire.
    3. Screw in each wire into V- and V+ of the power supply.        
       <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/85d7b784-a945-44a3-820e-9cf8310fff9d" />
-   5. Grab the other ends of the wires and connect them to the PCB (MAKE SURE TO CHECK POLARITY!!!)        
+   5. Grab the other ends of the wires and connect them to the PCB on the 36V in connector (MAKE SURE TO CHECK POLARITY!!!)        
       **(DO NOT CONNECT THE POWER CHORT INTO THE WALL SCOCKET JUST YET!!)**
 ### Connecting the AMP to the PCB
    1. Grab and cut two 16 AWG wires.
