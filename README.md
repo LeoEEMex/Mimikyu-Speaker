@@ -18,21 +18,30 @@ This is a Custom Bluetooth Speaker in the shape of Mimikyu with Reactive LED's. 
 ### **Preparing the power supply**
    1. Grab the power cable as well as the power supply.
    2. Cut the female side (not the part that connects to the outlet) from the chord.              
-      <img width="100" height="100" alt="Female side of chord" src="https://github.com/user-attachments/assets/f7dc5035-3ea5-4294-8fcd-2af38463a92b" />          
+      <img width="150" height="150" alt="Female side of chord" src="https://github.com/user-attachments/assets/f7dc5035-3ea5-4294-8fcd-2af38463a92b" />          
    3. Strip the cable of the plastic covers and get each individual cable (black is the live, white is neutral, and green is ground).
    4. Grab the ring terminals and put one on each cable, with the exception of the live wire.
    5. Grab the power supply and unscrew the 3 screws for IN (live, neutral, ground).                    
       <img width="150" height="150" alt="live, neutral, ground" src="https://github.com/user-attachments/assets/2f51d908-ad77-4efe-b7d3-79c5fda0db70" />          
    6. Screw in each wire, with the exception of the live wire, on its corresponding place.         
    7. Leave the live wire floating for now.
-### Grab the switch and solder the live wire from the chord into one leg.
+### **Connecting the Switch**
+   1. Grab the switch and solder the live wire from the chord into one leg (if the chord wire doesn't reach the switch, cut a 16 AWG wiere piece and solder it to the chord live wire to make it longer).
    1. Grab and cut a 16 AWG wire.
    2. Solder one end into the switch.
    3. On the other end, grab a ring terminal and put it in it.
    4. Screw the that cable on the Live place on the power supply.       
       <img width="150" height="150" alt="Live port" src="https://github.com/user-attachments/assets/981e534b-b93a-4700-aa3a-eca3be444e19" />
-### Connect the power Supply to the PCB (DO NOT CONNECT THE POWER CABLE JUST YET!!)
-### Grab and cut 2 16 AWG wires
+### **Connecting the power supply to the PCB**
+   1. Grab and cut 2 other piece of the 16AWG wire.
+   2. Grab 2 ring terminals and put them on one end of each wire.
+   3. Screw in each wire into V- and V+ of the power supply.        
+      <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/85d7b784-a945-44a3-820e-9cf8310fff9d" />
+   5. Grab the other ends of the wires and connect them to the PCB (MAKE SURE TO CHECK POLARITY!!!)        
+      **(DO NOT CONNECT THE POWER CHORT INTO THE WALL SCOCKET JUST YET!!)**
+### Connecting the AMP to the PCB
+   1. Grab and cut two 16 AWG wires.
+   2. 
 [LED Reactivity](Code/ESP-32-SumerMini/SetUp.md)
 
 # CAD
