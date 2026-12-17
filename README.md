@@ -47,7 +47,7 @@ This is a Custom Bluetooth Speaker in the shape of Mimikyu with Reactive LED's. 
    1. Just grab the fuse and insert it on the fuse holder at the PCB (orientation doesn't matter)
 ### Connecting the AMP to the PCB for testing
    1. Grab and cut two 16 AWG wires.
-   2. Connect them into the 36V out connector/
+   2. Connect them into the 36V out connector/                
       <img width="150" height="150" alt="36V out" src="https://github.com/user-attachments/assets/4ad4fd8b-99de-4ee1-8375-ca03daa297dd" />
    3. Connect the other end of the wires on the IN terminals for the amplifier. (VERIFY POLARITY!!!)
 ### Connecting Speakers
