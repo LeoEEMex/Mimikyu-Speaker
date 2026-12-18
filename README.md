@@ -151,7 +151,7 @@ This is a Custom Bluetooth Speaker in the shape of Mimikyu with Reactive LED's. 
 <img width="150" height="150" alt="front bottom L head" src="https://github.com/user-attachments/assets/e8e1b02b-e76d-4b62-be14-10141acb46f2" /><br>
 ***Front bottom right head:*** <br>
 <img width="150" height="150" alt="front bottom right head" src="https://github.com/user-attachments/assets/9658b2cc-3d9d-4568-bd1e-d2f15cc08009" /><br>
-Add epoxy on the joint (either side works) and join them together. If necessary remove excess. Wait until the epoxy dries up.<br>
+***Add epoxy on the joint (either side works) and join them together. If necessary remove excess. Wait until the epoxy dries up.*** <br>
    ***9. Now, grab the joined part we just made (the lower half section of his face), and the first joined part (upper half part of the face).*** <br>
 ***Lower half:*** <br>
 <img width="150" height="150" alt="lower half of face" src="https://github.com/user-attachments/assets/072e6fd8-2b48-4c5b-9550-f7c312ca13f9" /><br>
