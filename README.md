@@ -102,7 +102,7 @@ This is a Custom Bluetooth Speaker in the shape of Mimikyu with Reactive LED's. 
    4. Disconnect all the connectors (including block connectors).
    5. Ur ready to assemble everything.
 
-# Assembly (Prints)
+# Assembly
 ### Recommended printing settings (PETG):
 
 - Speaker's Enclosure (To keep resonance as low as possible):
@@ -125,6 +125,7 @@ This is a Custom Bluetooth Speaker in the shape of Mimikyu with Reactive LED's. 
    8. X-Y hole compensation: 0.2mm
    9. X-Y contour compensation: -0.05mm
    10. Precise wall
+
 ### Assembly (Front)
    ***1. Grab the "front right ear" print as well as the MS3625.*** <br>
 <img width="150" height="150" alt="Front right ear" src="https://github.com/user-attachments/assets/5118856d-3e4f-4d54-876a-178310bda082" />
