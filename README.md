@@ -2,8 +2,8 @@
 This is a Custom Bluetooth Speaker in the shape of Mimikyu with Reactive LED's. I made this project as a gift so my goal was to make it as best as professional as possible. What I mean by this is that the final product should look clean and sound and work just as good a something that can be bought on the store. To achieve this cleanness' decided to make my first custom PCB. So the cleanness is both inside and outside. From the start of this project I knew there would be some problems and the most important or the one I was/am most afraid of is resonance. This is because when a speaker sounds, it doesn't just sent vibrations to the front, but to all direction, most importantly the speaker itself vibrates which in turn would cause the enclosure to vibrate with it. And the problem with this vibration is that they would make the whole speaker shake up which is not necessarily the end of the world but this could cause the speaker to move and fall or just make unpleasant sound. Besides vibrations, just making the mimikyu form in general would and was a problem, since until this point I've only made models that are squared, nor characters with uniform or not ordinary forms.
 
 # Schematic and PCB
-<img width="600" height="350" alt="Schematic" src="https://github.com/user-attachments/assets/a1e58cf1-61fb-4420-a3fc-200aa9d9914a" />
-<img width="600" height="350" alt="PCB" src="https://github.com/user-attachments/assets/8f5f7c71-16a3-42f4-9052-820d6b15c0b4" />
+<img width="600" height="350" alt="Schematic" src="https://github.com/user-attachments/assets/a1e58cf1-61fb-4420-a3fc-200aa9d9914a" /><br>
+<img width="600" height="350" alt="PCB" src="https://github.com/user-attachments/assets/8f5f7c71-16a3-42f4-9052-820d6b15c0b4" /><br>
 - So as it can be seen the main difference between the schematic to the PCB is that for the PCB I used connectors rather than just connecting toe modules into the PCB. I decided to not implement the connectors and just add them on the PCB to have a cleaner finished schematic.
 
 # Assembly (Preparation and testing)
