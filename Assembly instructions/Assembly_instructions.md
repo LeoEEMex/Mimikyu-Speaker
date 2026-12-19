@@ -1,8 +1,8 @@
-# Assembly
-<br>
+# Assembly instructions
 <br>
 
 # Preparation
+
 ### **Preparing components (pin headers)**
    1. First solder the pin headers on the components that are missing them so that they are easily soldered into the PCB.
 ### **Preparing the LM25HVs'**
