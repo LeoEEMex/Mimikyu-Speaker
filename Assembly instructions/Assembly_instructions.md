@@ -10,8 +10,8 @@
    2. Connect the power supply into the -IN & +IN of the LM2596HV ad using a multimeter measure the output, make sure to set both at 5V by tunring the potentiometer left or right.
 ### **PCB**
    1. Solder every component onto the PCB (with the excpetion of the ESP-32 and the ESP-32-Supermini). Even though the prinitng on the PCB should be easy to follow, if it results confusing, follow the PCB or schematic to guide u.
-   2. [Schematic picture](Mimikyu-Speaker/shematic_and_PCB/Pics/Schematic.png)
-   3. [PCB picture](Mimikyu-Speaker/shematic_and_PCB/Pics/PCB.png)
+   2. ![Schematic picture](../shematic_and_PCB/Pics/Schematic.png)
+   3. [PCB picture](../shematic_and_PCB/Pics/PCB.png)
 
 ### **Preparing the ESP-32**
    1. Grab the ESP-32 and upload the code following this instructions: 
