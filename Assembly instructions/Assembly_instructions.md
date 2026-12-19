@@ -10,12 +10,12 @@
    2. Connect the power supply into the -IN & +IN of the LM2596HV ad using a multimeter measure the output, make sure to set both at 5V by tunring the potentiometer left or right.
 ### **PCB**
    1. Solder every component onto the PCB (with the excpetion of the ESP-32 and the ESP-32-Supermini). Even though the prinitng on the PCB should be easy to follow, if it results confusing, follow the PCB or schematic to guide u.
-   2. ![Schematic picture](../shematic_and_PCB/Pics/Schematic.png)
+   2. [Schematic picture](../shematic_and_PCB/Pics/Schematic.png)
    3. [PCB picture](../shematic_and_PCB/Pics/PCB.png)
 
 ### **Preparing the ESP-32**
    1. Grab the ESP-32 and upload the code following this instructions: 
-[ESP-32 code instructions](Code/ESP32/ESP32-instructions.md)
+[ESP-32 code instructions](../Code/ESP32/ESP32-instructions.md)
    2. Solder the ESP-32 to the PCB.
 ### **Preparing the power supply**
    1. Grab the power cable as well as the power supply.
@@ -73,7 +73,7 @@
 | 8 Pin           | LCD Screen          | <img width="150" height="150" alt="LCD" src="https://github.com/user-attachments/assets/cad24a32-7438-4e26-9658-351cd5e0d267" />  |
 
 ### Preparing the ESP-32_SuperMini
-1. Follow these [instructions](Code/ESP-32-SumerMini/SetUp.md).
+1. Follow these [instructions](../Code/ESP-32-SumerMini/SetUp.md).
 
 # Testing
    1. Now that everything is connected, it is time to test, but just before actually connecting to power make sure everything is connected properly, preferably with a multimer, but at least a quick recap and watch on the cables.
@@ -92,7 +92,7 @@
    3. This is sets the max sound for the speakers without risking damaging them and warranting that the sound quality is ok.
    4. Warning: You can set the limit to the max but beware that there will be no protection for ur speakers, meaning it will be completely up for the user. 
 ### Finish testing
-   1. Go back to [AMP Calibration](#AMP-Calibration) and the [ESP-32-Super-Mini](Code/ESP-32-SumerMini/SetUp.md). as needed to calibrate them.
+   1. Go back to [AMP Calibration](#AMP-Calibration) and the [ESP-32-Super-Mini](../Code/ESP-32-SumerMini/SetUp.md). as needed to calibrate them.
    2. Once everything is done, turn off the switch.
    3. Disconnect the power chord from the outlet.
    4. Disconnect all the connectors (including block connectors).
