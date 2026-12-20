@@ -133,19 +133,21 @@
 [Instructions for bottom lid](Assembly_bottom_lid.md)<br>
 
 ### Placing the threaded inserts 
-* Front: <br>
-***Place M3 threaded inserts on these holes:*** <br>
+* ***Front: *** <br>
+Place M3 threaded inserts on these holes: <br>
 <img width="312" height="317" alt="M3 inserts" src="https://github.com/user-attachments/assets/ec50ed17-3929-4e33-8b62-cff00c787766" /><br>
-<img width="454" height="292" alt="image" src="https://github.com/user-attachments/assets/dd1dc4a8-047b-41cc-b6fd-2550dddd463c" /><br>
+<img width="454" height="292" alt="M3 inserts screen" src="https://github.com/user-attachments/assets/dd1dc4a8-047b-41cc-b6fd-2550dddd463c" /><br>
+***Place M10 threaded inserts in these holes:*** <br>
+<img width="499" height="239" alt="M10 inserts" src="https://github.com/user-attachments/assets/9412f605-585a-45c5-af94-72250bf3bb10" /><br>
 
 
-
-***Place M10 threaded inserts on these holes:*** <br>
-<!--Insert img for bottom lid m10-->
-
-* Back: <br>
-***Place M3 threaded inserts on these holes:*** <br>
+* ***Back: *** <br>
+Place M3 threaded inserts on these holes: <br>
+<img width="479" height="326" alt="M3 inserts" src="https://github.com/user-attachments/assets/cdac32e7-5c5a-402b-9431-0ea6ebe9c047" /><br>
 
 
-* Bottom lid: <br>
-***Place M3 threaded inserts on these holes:*** <br>
+* ***Bottom lid: *** <br>
+Place M10 threaded inserts in these holes: <br>
+<img width="316" height="250" alt="M10 inserts holes" src="https://github.com/user-attachments/assets/1ba825d9-b9e6-490c-bdd1-49e909f15e6c" /> <br>
+
+# Placing components
