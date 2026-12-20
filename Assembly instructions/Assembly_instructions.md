@@ -136,7 +136,8 @@
 * Front: <br>
 ***Place M3 threaded inserts on these holes:*** <br>
 <img width="312" height="317" alt="M3 inserts" src="https://github.com/user-attachments/assets/ec50ed17-3929-4e33-8b62-cff00c787766" /><br>
-<img width="312" height="292" alt="M3 inserts screen" src="https://github.com/user-attachments/assets/e025ac29-5887-4b2e-970a-e31b7ed7574c" />
+<img width="454" height="292" alt="image" src="https://github.com/user-attachments/assets/dd1dc4a8-047b-41cc-b6fd-2550dddd463c" /><br>
+
 
 
 ***Place M10 threaded inserts on these holes:*** <br>
