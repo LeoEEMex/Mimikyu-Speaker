@@ -6,22 +6,11 @@ This is a Custom Bluetooth Speaker in the shape of Mimikyu with Reactive LED's. 
 <img width="600" height="350" alt="PCB" src="https://github.com/user-attachments/assets/8f5f7c71-16a3-42f4-9052-820d6b15c0b4" /><br>
 - So as it can be seen the main difference between the schematic to the PCB is that for the PCB I used connectors rather than just connecting toe modules into the PCB. I decided to not implement the connectors and just add them on the PCB to have a cleaner finished schematic.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# Assembly
+For the assemble instruction click [here](Assembly_instructions/Assembly_instructions.md).
 
 # Simulations
+
 
 # BOM
 |Name                           |Quantity| Individual package cost | Use                                                                              | Link |
