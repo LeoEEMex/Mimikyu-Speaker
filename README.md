@@ -11,14 +11,14 @@ For the assemble instruction click [here](Assembly-instructions/Assembly_instruc
 
 # Simulations
 [Simulation 1 results](Michelaneous/studies/1Studies_Report_2026-12-05.html)<br>
-[Simulation 2 results](2Studies_Report_2026-12-05.html)<br>
-[Simulation 3 results](3Studies_Report_2026-12-06.html)<br>
+[Simulation 2 results](Michelaneous/studies/2Studies_Report_2026-12-05.html)<br>
+[Simulation 3 results](Michelaneous/studies/3Studies_Report_2026-12-06.html)<br>
 These are all the results from the studies made to the enclosure of speakers ONLY. I only made the study on the enclosure because if I were to do these on the whole model not only would it take forever do to the enormous amount of parts (the main body alone is around 30 parts and I'm doing all this on a 5 year old school laptop (now mine) so as u can imagine it would die :/)<br>
 Besides the hardware limitations the part that will fill the most if not all the vibrations will be the speaker's enclosure rather than the whole body, so it's just more efficient to run the simulation on only one enclosure (even tho L and R speaker's enclosure are slightly different, the form is the same which is what matters the most on the simulation). So with that in mind I also combined the back and front lid to the enclosure body since either way these would be glued.<br>
 The main changes from simulation to simulation are just changes on the setup rather than changes on the actual model. For ex., the first simulation had a frictionless constraint at the back rather that a fixed constraint to keep it from moving. This was fixed on simulation 2 where I added the fixed constraint. These made the simulation more realistic but it still lacked other constraints to be closer to reality which were added on simulation 3 where I added a mass at the center to simulate the speaker's weight as well as a fixed constraint at the joint.<br>
 
 ### Conclusion
-After going over the setup of the simulation, what the final simulation showed was that the main vibration happened at the center of were the speaker would sit at. So what i did was I thicken it so it would...
+After going over the setup of the simulation, what the final simulation showed was that the main vibration happened at the center of were the speaker would sit at. So what i did was I thicken it so it wouldn't deform as the vibrations increased. Besides that all other parts of the enclosure seemed to behave accordingly and not deform much or at all with the increase of vibrations (frequency). Still actual tests will need to be made and changes will most likely happen on the future.<br>
 
 # BOM
 |Name                           |Quantity| Individual package cost | Use                                                                              | Link |
