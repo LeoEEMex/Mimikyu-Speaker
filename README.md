@@ -13,14 +13,14 @@ It took me some time to figure things out but it came out perfectly tbh (Ik it d
 Somethings like the speaker's enclosure, the sunglasses and other "flat" things I made them using the regular solids mode. <br>
 DISCLAIMER: All the components shown (with the exception of the power supply, speaker, buttons, and switch) are not mine and were downloaded and used from other sources and/or kiCad library, this includes components at the PCB as well as the footprints. <br>
 All original folders and files are included on the repo. <br>
--MS3625 (INMP441): https://grabcad.com/library/inmp441-i2s-microphone-module-1
--LM2596HV: https://grabcad.com/library/lm2596-module-for-kicad-1
--ESP32 C3 SuperMini: https://www.snapeda.com/parts/ESP32-C3%20SuperMini_TH/Espressif%20Systems/view-part/?welcome=home
--Esp-32: https://www.snapeda.com/parts/ESP32-DEVKITC/Espressif%20Systems/view-part/?company=NA&amp;welcome=home&amp;ref=search&amp;t=esp32D
--REC5A-0505SW/H2: https://app.ultralibrarian.com/details/5c169e86-d030-11ec-9033-0a34d6323d74/Recom-Power/REC5A-0505SW-H2?uid=76384173&exports=37&exports=42&open=exports
--Aux: https://grabcad.com/library/pj-307-stereo-connector-1
--Screen: https://grabcad.com/library/3-2-tft-spi-240x320-v1-0-1
--PCM5102A: https://grabcad.com/library/pcm5102-dac-audio-modul-1
+-MS3625 (INMP441): https://grabcad.com/library/inmp441-i2s-microphone-module-1 <br>
+-LM2596HV: https://grabcad.com/library/lm2596-module-for-kicad-1 <br>
+-ESP32 C3 SuperMini: https://www.snapeda.com/parts/ESP32-C3%20SuperMini_TH/Espressif%20Systems/view-part/?welcome=home <br>
+-Esp-32: https://www.snapeda.com/parts/ESP32-DEVKITC/Espressif%20Systems/view-part/?company=NA&amp;welcome=home&amp;ref=search&amp;t=esp32D <br>
+-REC5A-0505SW/H2: https://app.ultralibrarian.com/details/5c169e86-d030-11ec-9033-0a34d6323d74/Recom-Power/REC5A-0505SW-H2?uid=76384173&exports=37&exports=42&open=exports <br>
+-Aux: https://grabcad.com/library/pj-307-stereo-connector-1 <br>
+-Screen: https://grabcad.com/library/3-2-tft-spi-240x320-v1-0-1 <br>
+-PCM5102A: https://grabcad.com/library/pcm5102-dac-audio-modul-1 <br>
 
 
 
