@@ -13,14 +13,14 @@ It took me some time to figure things out but it came out perfectly tbh (Ik it d
 Somethings like the speaker's enclosure, the sunglasses and other "flat" things I made them using the regular solids mode. <br>
 DISCLAIMER: All the components shown (with the exception of the power supply, speaker, buttons, and switch) are not mine and were downloaded and used from other sources and/or kiCad library, this includes components at the PCB as well as the footprints. <br>
 All original folders and files are included on the repo. <br>
--MS3625 (INMP441): https://grabcad.com/library/inmp441-i2s-microphone-module-1 <br>
--LM2596HV: https://grabcad.com/library/lm2596-module-for-kicad-1 <br>
--ESP32 C3 SuperMini: https://www.snapeda.com/parts/ESP32-C3%20SuperMini_TH/Espressif%20Systems/view-part/?welcome=home <br>
--Esp-32: https://www.snapeda.com/parts/ESP32-DEVKITC/Espressif%20Systems/view-part/?company=NA&amp;welcome=home&amp;ref=search&amp;t=esp32D <br>
--REC5A-0505SW/H2: https://app.ultralibrarian.com/details/5c169e86-d030-11ec-9033-0a34d6323d74/Recom-Power/REC5A-0505SW-H2?uid=76384173&exports=37&exports=42&open=exports <br>
--Aux: https://grabcad.com/library/pj-307-stereo-connector-1 <br>
--Screen: https://grabcad.com/library/3-2-tft-spi-240x320-v1-0-1 <br>
--PCM5102A: https://grabcad.com/library/pcm5102-dac-audio-modul-1 <br>
+- MS3625 (INMP441): https://grabcad.com/library/inmp441-i2s-microphone-module-1 <br>
+- LM2596HV: https://grabcad.com/library/lm2596-module-for-kicad-1 <br>
+- ESP32 C3 SuperMini: https://www.snapeda.com/parts/ESP32-C3%20SuperMini_TH/Espressif%20Systems/view-part/?welcome=home <br>
+- Esp-32: https://www.snapeda.com/parts/ESP32-DEVKITC/Espressif%20Systems/view-part/?company=NA&amp;welcome=home&amp;ref=search&amp;t=esp32D <br>
+- REC5A-0505SW/H2: https://app.ultralibrarian.com/details/5c169e86-d030-11ec-9033-0a34d6323d74/Recom-Power/REC5A-0505SW-H2?uid=76384173&exports=37&exports=42&open=exports <br>
+- Aux: https://grabcad.com/library/pj-307-stereo-connector-1 <br>
+- Screen: https://grabcad.com/library/3-2-tft-spi-240x320-v1-0-1 <br>
+- PCM5102A: https://grabcad.com/library/pcm5102-dac-audio-modul-1 <br>
 
 
 
@@ -29,7 +29,7 @@ All original folders and files are included on the repo. <br>
 # Schematic and PCB
 <img width="600" height="350" alt="Schematic" src="https://github.com/user-attachments/assets/a1e58cf1-61fb-4420-a3fc-200aa9d9914a" /><br>
 <img width="600" height="350" alt="PCB" src="https://github.com/user-attachments/assets/8f5f7c71-16a3-42f4-9052-820d6b15c0b4" /><br>
-- So as it can be seen the main difference between the schematic to the PCB is that for the PCB I used connectors rather than just connecting toe modules into the PCB. I decided to not implement the connectors and just add them on the PCB to have a cleaner finished schematic.
+So as it can be seen the main difference between the schematic to the PCB is that for the PCB I used connectors rather than just connecting toe modules into the PCB. I decided to not implement the connectors and just add them on the PCB to have a cleaner finished schematic.
 
 # Assembly
 For the assemble instruction click [here](Assembly_instructions/Assembly_instructions.md).
