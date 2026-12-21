@@ -1,6 +1,6 @@
 # Assembly of front main body
    ***1. Grab the "front right ear" print as well as the MS3625.*** <br>
-<img width="150" height="150" alt="Front right ear" src="https://github.com/user-attachments/assets/5118856d-3e4f-4d54-876a-178310bda082" />
+<img width="150" height="150" alt="Front right ear" src="https://github.com/user-attachments/assets/5118856d-3e4f-4d54-876a-178310bda082" /> <br>
    ***2. Grab the "front right top head" print and the "front right ear" print***<br>
 <img width="150" height="150" alt="front R top head" src="https://github.com/user-attachments/assets/8ec2c450-ad7d-4918-ba25-323a1ef408e3" /><br>
 ***Add epoxy on the joint (either side works) and join them together, make sure the part are alligned; If necessary remove excess. Wait until the epoxy dries up***<br>
