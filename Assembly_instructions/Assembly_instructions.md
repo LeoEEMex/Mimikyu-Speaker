@@ -150,3 +150,47 @@ Place M10 threaded inserts in these holes: <br>
 <img width="316" height="250" alt="M10 inserts holes" src="https://github.com/user-attachments/assets/1ba825d9-b9e6-490c-bdd1-49e909f15e6c" /> <br>
 
 # Placing components
+
+### AUX
+1. Grab the AUX port and the front part. <br>
+<img width="300" height="200" alt="AUX port" src="https://github.com/user-attachments/assets/499be7fd-57a8-4bd6-b631-7600b1a8e6e6" /> <br>
+2. Put it on the front cover designated whole with the pins facing down using hot glue or Epoxy. <br>
+<img width="300" height="200" alt="Aux location" src="https://github.com/user-attachments/assets/51822ecc-6143-4c99-8aea-06419f6045ab" /> <br>
+3. This is how it should look like: <br>
+<img width="300" height="200" alt="back pov" src="https://github.com/user-attachments/assets/7cbf2d37-b03a-438a-80c2-d5a822a78453" /> <br>
+<img width="300" height="200" alt="front pov" src="https://github.com/user-attachments/assets/2d60106e-dd6c-4d5e-82c2-355ab4cf03f5" /> <br>
+
+
+### MS3625
+1. Grab the front side print as well as the MS3625. <br>
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/243cdbff-6b6b-4059-bdc2-132889d8abc9" /><br>
+<img width="300" height="200" alt="MS3625" src="https://github.com/user-attachments/assets/3fdc13da-091c-4e63-b140-607c3a55e70e" /><br>
+2. Place the MS3625 on the inside of the right ear using hot glue or epoxy <br>
+<img width="300" height="200" alt="R front ear with mic" src="https://github.com/user-attachments/assets/c9c004a3-2977-4ef2-9ae5-4f02b91724b3" /><br>
+***Make sure the wires go through the opening, they can be left loose or be secured with either hot glue or Epoxy*** <br>
+
+### LCD screen
+1. Grab the LCD screen, 4 M3 screws (8mm long), and the front side. <br>
+<img width="300" height="200" alt="LCD screen" src="https://github.com/user-attachments/assets/cc0724ee-ff96-4575-9f91-bc19395f75a9" /> <br>
+<img width="300" height="200" alt="LCD location" src="https://github.com/user-attachments/assets/4bdf202e-3693-4620-8784-81048d0891c4" /> <br>
+2. Place the LCD screen at the hole from behind the front body and screw it in. <br>
+3. This is how it should look like: <br>
+<img width="300" height="200" alt="Front pov" src="https://github.com/user-attachments/assets/5f683728-76e1-480e-b122-14bbf701d61d" /> <br>
+<img width="300" height="250" alt="Back pov" src="https://github.com/user-attachments/assets/a52cef2c-5a79-4405-afb5-6185eb635dfc" /> <br>
+
+### Buttons
+
+### Power supply
+
+### Switch
+
+### TPA3255
+
+### PCB 
+
+### Speaker
+
+### LED's
+
+
+
