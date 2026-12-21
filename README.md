@@ -9,8 +9,18 @@ I present u "Create a form"! perfectly hidden on the create menu of solids so th
 <img width="364" height="88" alt="image" src="https://github.com/user-attachments/assets/a09d2d3b-a921-4a29-bef3-8d691ca933e6" /><br>
 Turns out this is very close to Blender, not the exact same but native to Fusion, meaning that there wouldn't be headache on importing it to Fusion. So using this feature as well as the good old YouTube tutorials: https://youtu.be/ssXWVkJ0RhM?si=f5rVCMYAb0URcBAJ.  I was able to create something beatuful: <br>
 <img width="1920" height="556" alt="render img" src="https://github.com/user-attachments/assets/45df6722-a32c-4df4-9015-bb8fa5b20a13" /><br>
-
-
+It took me some time to figure things out but it came out perfectly tbh (Ik it doesn't give 100% vibes of art the clown but this is my first ever form so I think it is good enough at least)<br>
+Somethings like the speaker's enclosure, the sunglasses and other "flat" things I made them using the regular solids mode. <br>
+DISCLAIMER: All the components shown (with the exception of the power supply, speaker, buttons, and switch) are not mine and were downloaded and used from other sources and/or kiCad library, this includes components at the PCB as well as the footprints. <br>
+All original folders and files are included on the repo. <br>
+-MS3625 (INMP441): https://grabcad.com/library/inmp441-i2s-microphone-module-1
+-LM2596HV: https://grabcad.com/library/lm2596-module-for-kicad-1
+-ESP32 C3 SuperMini: https://www.snapeda.com/parts/ESP32-C3%20SuperMini_TH/Espressif%20Systems/view-part/?welcome=home
+-Esp-32: https://www.snapeda.com/parts/ESP32-DEVKITC/Espressif%20Systems/view-part/?company=NA&amp;welcome=home&amp;ref=search&amp;t=esp32D
+-REC5A-0505SW/H2: https://app.ultralibrarian.com/details/5c169e86-d030-11ec-9033-0a34d6323d74/Recom-Power/REC5A-0505SW-H2?uid=76384173&exports=37&exports=42&open=exports
+-Aux: https://grabcad.com/library/pj-307-stereo-connector-1
+-Screen: https://grabcad.com/library/3-2-tft-spi-240x320-v1-0-1
+-PCM5102A: https://grabcad.com/library/pcm5102-dac-audio-modul-1
 
 
 
@@ -80,4 +90,4 @@ After going over the setup of the simulation, what the final simulation showed w
 |Acrylic Caulk                  | 1      |                    $5.61|   To seal airtight the speakers enclosure with the back lid                      | [HomeDepot](https://www.homedepot.com/p/Loctite-Polyseamseal-All-Purpose-10-oz-Clear-Latex-Caulk-Sealant-2154740/304219355)  |
 |Custom PCB + shipping          | 1      |                   $35.28|   Custop PCB to avoid wiring mess and easeir and cleaner assembly                | [JLCPCB](https://jlcpcb.com/) |
 |Aliexpress shpping + fees      |        |                   $17.81|                                                                                  | |
-|Total                          |        |                  $305.15|                                                                                  | |
+|Total                          |        |                  $317.78|                                                                                  | |
