@@ -179,8 +179,22 @@ Place M10 threaded inserts in these holes: <br>
 <img width="300" height="250" alt="Back pov" src="https://github.com/user-attachments/assets/a52cef2c-5a79-4405-afb5-6185eb635dfc" /> <br>
 
 ### Buttons
+1. Grab the buttons, one of each color and the nut that they come with. Also grab the front part. <br>
+<img width="300" height="200" alt="buttons" src="https://github.com/user-attachments/assets/d6b7ea01-b525-4d33-99cd-81218367f698" /> <br>
+<img width="300" height="200" alt="buttons location" src="https://github.com/user-attachments/assets/4f5638f6-9dbd-4215-9164-b442f41a688f" /> <br>
+2. Put each button on a hole and put the nut from the back so the buttons are hold tight. U can add epoxy or glue to make sure they don't come off but it shouldn't be necessary.
+3. These is how it should look like:
+<img width="300" height="200" alt="front pov" src="https://github.com/user-attachments/assets/8a020a26-618e-4a84-9628-d1636a334673" /> <br>
+
 
 ### Power supply
+1. Grab the power supply and the back part as well as the back lid.
+<img width="300" height="200" alt="back part" src="https://github.com/user-attachments/assets/e830c611-edaf-4eaa-810c-94a8c3414edc" /> <br>
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/e05b4d2a-56e7-414c-9106-776aa95b26aa" /> <br>
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/7b491a88-85e6-4500-add2-98f423a10e5b" /> <br> 
+
+2. 
+3. 
 
 ### Switch
 
