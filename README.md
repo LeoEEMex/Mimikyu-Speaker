@@ -1,6 +1,21 @@
 # Mimikyu-Speaker
 This is a Custom Bluetooth Speaker in the shape of Mimikyu with Reactive LED's. I made this project as a gift so my goal was to make it as best as professional as possible. What I mean by this is that the final product should look clean and sound and work just as good a something that can be bought on the store. To achieve this cleanness' decided to make my first custom PCB. So the cleanness is both inside and outside. From the start of this project I knew there would be some problems and the most important or the one I was/am most afraid of is resonance. This is because when a speaker sounds, it doesn't just sent vibrations to the front, but to all direction, most importantly the speaker itself vibrates which in turn would cause the enclosure to vibrate with it. And the problem with this vibration is that they would make the whole speaker shake up which is not necessarily the end of the world but this could cause the speaker to move and fall or just make unpleasant sound. Besides vibrations, just making the mimikyu form in general would and was a problem, since until this point I've only made models that are squared, nor characters with uniform or not ordinary forms.
 
+# CAD
+So if it was not obvious by the tile, this speaker is made to be a mimikyu speaker. So why the sunflower on the speakers? Well it was actually supposed to be a combination of Art the Clown and Mimikyu but due to my poor and barely learned modeling skills I decided to keep it "simple" and stick only with mimikyu. I have been modeling in Fusion for a while now (prob 3-4 years) but all the models were mainly "squared," what I mean by this is that they were made from a parent common 3D figure like a cube, sphere, etc., not an irregular form like any character would need. So I actually tried to use that experience in his project, which ended up being horrible and straight out of a nightmare. <br>
+<img width="408" height="512" alt="horrible eye melting image" src="https://github.com/user-attachments/assets/ad33ade5-a44c-4ac7-a7a0-b106b86ce8aa" /><br>
+Yes, it is horribly and had to unfortunately be put down for the sake of out eyes. So after failing horribly and thinking on giving up, I investigated a bit and thought on using blender, I've tried using it previously but the experience wasn't the best... so I was really hesitant on going through that pad, specially since I had the fear of making a perfect mimikyu only for it to be a nightmare to export and work with in fusion. Luckily I though, "surely Fusion should have something similar right?" and to my surprise I was right!<br>
+I present u "Create a form"! perfectly hidden on the create menu of solids so that no one can find it...<br>
+<img width="364" height="88" alt="image" src="https://github.com/user-attachments/assets/a09d2d3b-a921-4a29-bef3-8d691ca933e6" /><br>
+Turns out this is very close to Blender, not the exact same but native to Fusion, meaning that there wouldn't be headache on importing it to Fusion. So using this feature as well as the good old YouTube tutorials: https://youtu.be/ssXWVkJ0RhM?si=f5rVCMYAb0URcBAJ.  I was able to create something beatuful: <br>
+<img width="1920" height="556" alt="render img" src="https://github.com/user-attachments/assets/45df6722-a32c-4df4-9015-bb8fa5b20a13" /><br>
+
+
+
+
+
+
+
 # Schematic and PCB
 <img width="600" height="350" alt="Schematic" src="https://github.com/user-attachments/assets/a1e58cf1-61fb-4420-a3fc-200aa9d9914a" /><br>
 <img width="600" height="350" alt="PCB" src="https://github.com/user-attachments/assets/8f5f7c71-16a3-42f4-9052-820d6b15c0b4" /><br>
