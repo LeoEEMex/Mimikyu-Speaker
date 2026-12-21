@@ -1,24 +1,49 @@
 # Mimikyu-Speaker
 This is a Custom Bluetooth Speaker in the shape of Mimikyu with Reactive LED's. I made this project as a gift so my goal was to make it as best as professional as possible. What I mean by this is that the final product should look clean and sound and work just as good a something that can be bought on the store. To achieve this cleanness' decided to make my first custom PCB. So the cleanness is both inside and outside. From the start of this project I knew there would be some problems and the most important or the one I was/am most afraid of is resonance. This is because when a speaker sounds, it doesn't just sent vibrations to the front, but to all direction, most importantly the speaker itself vibrates which in turn would cause the enclosure to vibrate with it. And the problem with this vibration is that they would make the whole speaker shake up which is not necessarily the end of the world but this could cause the speaker to move and fall or just make unpleasant sound. Besides vibrations, just making the mimikyu form in general would and was a problem, since until this point I've only made models that are squared, nor characters with uniform or not ordinary forms.
 
+# CAD
+So if it was not obvious by the tile, this speaker is made to be a mimikyu speaker. So why the sunflower on the speakers? Well it was actually supposed to be a combination of Art the Clown and Mimikyu but due to my poor and barely learned modeling skills I decided to keep it "simple" and stick only with mimikyu. I have been modeling in Fusion for a while now (prob 3-4 years) but all the models were mainly "squared," what I mean by this is that they were made from a parent common 3D figure like a cube, sphere, etc., not an irregular form like any character would need. So I actually tried to use that experience in his project, which ended up being horrible and straight out of a nightmare. <br>
+<img width="408" height="512" alt="horrible eye melting image" src="https://github.com/user-attachments/assets/ad33ade5-a44c-4ac7-a7a0-b106b86ce8aa" /><br>
+Yes, it is horribly and had to unfortunately be put down for the sake of out eyes. So after failing horribly and thinking on giving up, I investigated a bit and thought on using blender, I've tried using it previously but the experience wasn't the best... so I was really hesitant on going through that pad, specially since I had the fear of making a perfect mimikyu only for it to be a nightmare to export and work with in fusion. Luckily I though, "surely Fusion should have something similar right?" and to my surprise I was right!<br>
+I present u "Create a form"! perfectly hidden on the create menu of solids so that no one can find it...<br>
+<img width="364" height="88" alt="image" src="https://github.com/user-attachments/assets/a09d2d3b-a921-4a29-bef3-8d691ca933e6" /><br>
+Turns out this is very close to Blender, not the exact same but native to Fusion, meaning that there wouldn't be headache on importing it to Fusion. So using this feature as well as the good old YouTube tutorials: https://youtu.be/ssXWVkJ0RhM?si=f5rVCMYAb0URcBAJ.  I was able to create something beatuful: <br>
+<img width="1920" height="556" alt="render img" src="https://github.com/user-attachments/assets/45df6722-a32c-4df4-9015-bb8fa5b20a13" /><br>
+It took me some time to figure things out but it came out perfectly tbh (Ik it doesn't give 100% vibes of art the clown but this is my first ever form so I think it is good enough at least)<br>
+Somethings like the speaker's enclosure, the sunglasses and other "flat" things I made them using the regular solids mode. <br>
+DISCLAIMER: All the components shown (with the exception of the power supply, speaker, buttons, and switch) are not mine and were downloaded and used from other sources and/or kiCad library, this includes components at the PCB as well as the footprints. <br>
+All original folders and files are included on the repo. <br>
+- MS3625 (INMP441): https://grabcad.com/library/inmp441-i2s-microphone-module-1 <br>
+- LM2596HV: https://grabcad.com/library/lm2596-module-for-kicad-1 <br>
+- ESP32 C3 SuperMini: https://www.snapeda.com/parts/ESP32-C3%20SuperMini_TH/Espressif%20Systems/view-part/?welcome=home <br>
+- Esp-32: https://www.snapeda.com/parts/ESP32-DEVKITC/Espressif%20Systems/view-part/?company=NA&amp;welcome=home&amp;ref=search&amp;t=esp32D <br>
+- REC5A-0505SW/H2: https://app.ultralibrarian.com/details/5c169e86-d030-11ec-9033-0a34d6323d74/Recom-Power/REC5A-0505SW-H2?uid=76384173&exports=37&exports=42&open=exports <br>
+- Aux: https://grabcad.com/library/pj-307-stereo-connector-1 <br>
+- Screen: https://grabcad.com/library/3-2-tft-spi-240x320-v1-0-1 <br>
+- PCM5102A: https://grabcad.com/library/pcm5102-dac-audio-modul-1 <br>
+
+
+
+
+
 # Schematic and PCB
 <img width="600" height="350" alt="Schematic" src="https://github.com/user-attachments/assets/a1e58cf1-61fb-4420-a3fc-200aa9d9914a" /><br>
 <img width="600" height="350" alt="PCB" src="https://github.com/user-attachments/assets/8f5f7c71-16a3-42f4-9052-820d6b15c0b4" /><br>
-- So as it can be seen the main difference between the schematic to the PCB is that for the PCB I used connectors rather than just connecting toe modules into the PCB. I decided to not implement the connectors and just add them on the PCB to have a cleaner finished schematic.
+So as it can be seen the main difference between the schematic to the PCB is that for the PCB I used connectors rather than just connecting toe modules into the PCB. I decided to not implement the connectors and just add them on the PCB to have a cleaner finished schematic.
 
 # Assembly
-For the assemble instruction click [here](Assembly-instructions/Assembly_instructions.md).
+For the assemble instruction click [here](Assembly_instructions/Assembly_instructions.md).
 
 # Simulations
 [Simulation 1 results](Michelaneous/studies/1Studies_Report_2026-12-05.html)<br>
-[Simulation 2 results](2Studies_Report_2026-12-05.html)<br>
-[Simulation 3 results](3Studies_Report_2026-12-06.html)<br>
+[Simulation 2 results](Michelaneous/studies/2Studies_Report_2026-12-05.html)<br>
+[Simulation 3 results](Michelaneous/studies/3Studies_Report_2026-12-06.html)<br>
 These are all the results from the studies made to the enclosure of speakers ONLY. I only made the study on the enclosure because if I were to do these on the whole model not only would it take forever do to the enormous amount of parts (the main body alone is around 30 parts and I'm doing all this on a 5 year old school laptop (now mine) so as u can imagine it would die :/)<br>
 Besides the hardware limitations the part that will fill the most if not all the vibrations will be the speaker's enclosure rather than the whole body, so it's just more efficient to run the simulation on only one enclosure (even tho L and R speaker's enclosure are slightly different, the form is the same which is what matters the most on the simulation). So with that in mind I also combined the back and front lid to the enclosure body since either way these would be glued.<br>
 The main changes from simulation to simulation are just changes on the setup rather than changes on the actual model. For ex., the first simulation had a frictionless constraint at the back rather that a fixed constraint to keep it from moving. This was fixed on simulation 2 where I added the fixed constraint. These made the simulation more realistic but it still lacked other constraints to be closer to reality which were added on simulation 3 where I added a mass at the center to simulate the speaker's weight as well as a fixed constraint at the joint.<br>
 
 ### Conclusion
-After going over the setup of the simulation, what the final simulation showed was that the main vibration happened at the center of were the speaker would sit at. So what i did was I thicken it so it would...
+After going over the setup of the simulation, what the final simulation showed was that the main vibration happened at the center of were the speaker would sit at. So what i did was I thicken it so it wouldn't deform as the vibrations increased. Besides that all other parts of the enclosure seemed to behave accordingly and not deform much or at all with the increase of vibrations (frequency). Still actual tests will need to be made and changes will most likely happen on the future.<br>
 
 # BOM
 |Name                           |Quantity| Individual package cost | Use                                                                              | Link |
@@ -65,4 +90,4 @@ After going over the setup of the simulation, what the final simulation showed w
 |Acrylic Caulk                  | 1      |                    $5.61|   To seal airtight the speakers enclosure with the back lid                      | [HomeDepot](https://www.homedepot.com/p/Loctite-Polyseamseal-All-Purpose-10-oz-Clear-Latex-Caulk-Sealant-2154740/304219355)  |
 |Custom PCB + shipping          | 1      |                   $35.28|   Custop PCB to avoid wiring mess and easeir and cleaner assembly                | [JLCPCB](https://jlcpcb.com/) |
 |Aliexpress shpping + fees      |        |                   $17.81|                                                                                  | |
-|Total                          |        |                  $305.15|                                                                                  | |
+|Total                          |        |                  $317.78|                                                                                  | |
