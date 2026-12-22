@@ -183,7 +183,7 @@ Place M10 threaded inserts in these holes: <br>
 <img width="300" height="200" alt="buttons" src="https://github.com/user-attachments/assets/d6b7ea01-b525-4d33-99cd-81218367f698" /> <br>
 <img width="300" height="200" alt="buttons location" src="https://github.com/user-attachments/assets/4f5638f6-9dbd-4215-9164-b442f41a688f" /> <br>
 2. Put each button on a hole and put the nut from the back so the buttons are hold tight. U can add epoxy or glue to make sure they don't come off but it shouldn't be necessary.
-3. These is how it should look like:
+3. These is how it should look like:<br>
 <img width="300" height="200" alt="front pov" src="https://github.com/user-attachments/assets/8a020a26-618e-4a84-9628-d1636a334673" /> <br>
 
 
@@ -206,10 +206,10 @@ Place M10 threaded inserts in these holes: <br>
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/bf2d4712-3ef7-4a26-8fed-b9a6c012b35f" /><br>
 
 ### PCB 
-1. Grab the bottom lid, the PCB, and 4 M10 screws.
+1. Grab the bottom lid, the PCB, and 4 M10 screws.<br>
 <img width="300" height="200" alt="PCB" src="https://github.com/user-attachments/assets/f5f211ff-29bd-4729-bf3d-46c0203360fb" /> <br>
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/d05b3000-a7f6-433b-932d-58adc26578ff" /> <br>
-3. Place the PCB on the bottom lid like this: 
+3. Place the PCB on the bottom lid like this: <br>
 <img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/07f959cb-34c1-4e92-90e5-b367ceec0d00" /> <br>
 4. Screw it in. <br>
 
@@ -221,18 +221,47 @@ Place M10 threaded inserts in these holes: <br>
 # Putting everything together
 
 ### Putting together front and back section
-1. Grab
+1. Grab the front and back part of mimikyu's body, and 8 M3 screws (40mm). <br>
+<img width="300" height="200" alt="back part of mimikyu" src="https://github.com/user-attachments/assets/ce78e406-7785-4190-9b8d-e6921204b81e" /> <br>
+<img width="300" height="200" alt="front par of mimikyu" src="https://github.com/user-attachments/assets/5f12601b-01b5-4f82-908e-44b78875c054" /> <br>
+2. Put the front and back together aligning the screw holes. <br>
+<img width="300" height="200" alt="back with front" src="https://github.com/user-attachments/assets/b3271679-55b6-47b3-964b-d8800d394944" /> <br>
+3. Screw it in. <br>
+<img width="300" height="200" alt="screw holes." src="https://github.com/user-attachments/assets/f428897c-e62d-41e3-81df-b3820b3f2e9d" /> <br>
 
-<!--Place this section after the instructionson putting front and back together
 ### Power supply
-1. Grab the power supply and the back part as well as the back lid. <br>
-<img width="300" height="200" alt="back part od mimikyu" src="https://github.com/user-attachments/assets/65ca17a8-7ea7-4a02-bfba-e7a5b25a5c36" /> <br>
+1. Grab the power supply and mimikyu's body as well as the back lid. <br>
+<img width="300" height="200" alt="mimikyu body" src="https://github.com/user-attachments/assets/18a0a4c5-0bd9-4637-9691-d8e565b659d6" />
 <img width="300" height="200" alt="power supply" src="https://github.com/user-attachments/assets/e05b4d2a-56e7-414c-9106-776aa95b26aa" /> <br>
 <img width="300" height="200" alt="lid" src="https://github.com/user-attachments/assets/7b491a88-85e6-4500-add2-98f423a10e5b" /> <br> 
-2. Put the power supply inside the back part:
-<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/5373dbce-d674-4bd3-a396-0249dccc7e79" /> <br>
-3. Grab the lid and put epoxy to fix it to the back. This is how it should look like:
--->
+2. Put the power supply inside the back part: <br>
+<img width="300" height="200" alt="mimikyu with power supply" src="https://github.com/user-attachments/assets/4feb8d8b-ad5b-427a-851c-36aad36df0e0" /> <br>
+3. Grab the lid and put epoxy to fix it to the back. This is how it should look like:<br>
+<img width="300" height="200" alt="back assembled" src="https://github.com/user-attachments/assets/cc22ef63-f7c1-4aeb-8bca-5133e9214247" /> <br>
+
+### Putting bottom lid
+1. Grab Mimikyu's body, bottom lid, and 6 M3 screws (4 8mm and 2 3mm). <br>
+1. Connect everything to the PCB now. <br>
+2. Once everything is connected u can either do wire management or just leave it as is. <br>
+3. Now place the bottom lid at the bottom of mimikyu's body and screw it in (green are the 3mm long screws: <br>
+<img width="300" height="200" alt="holes" src="https://github.com/user-attachments/assets/91ce12a7-4dc2-4f36-9fc1-2f01f5d8c618" /> <br>
+
+### Adding Speakers
+1. Grab both speaker's enclosures, mimikyu's body, and 2 M10 screws. <br>
+<img width="300" height="200" alt="assembled mimikyu body" src="https://github.com/user-attachments/assets/d66f61ba-5375-43ca-afcb-961c75932a2f" /> <br>
+<img width="300" height="200" alt="Right enclosure" src="https://github.com/user-attachments/assets/717c24d8-ecec-409e-b56c-787df4beeba0" /> <br>
+<img width="300" height="200" alt="Left enclosure" src="https://github.com/user-attachments/assets/7ecdcf06-89be-4ff0-89b1-9866cfeee685" /> <br>
+2. Place each speaker enclosure on it's respective place (L and R differ). <br>
+<img width="300" height="200" alt="bottom pov" src="https://github.com/user-attachments/assets/12504089-ade8-4ff8-abde-698cc84c864a" /> <br>
+3. Screw them in. <br>
+4. This is how the finished build should looks like: <br>
+<img width="200" height="300" alt="whole build" src="https://github.com/user-attachments/assets/2f2c68d3-e7eb-414f-88e7-591ed358eac0" /> <br>
+
+# Paint
+U can either just copy me and paint it as i did, or paint it as u want it doesn't matter much tbh, just make sure to sand if needed and do not pain the speaker's. If there are any openings u can use epoxy to seal it, just be careful and keep in mind that by doing so, u might loose the ability to easily open the speaker (whole build) if something were to malfunction.
+<img width="471" height="552" alt="image" src="https://github.com/user-attachments/assets/a80461fd-7ada-46df-aa6c-e2691a6337f7" />
 
 
+# Done!!
+### Do a final test to ensure everything works properly and recalibrate if needed. I really hope u like the build and enjoy ur new Bluetooth speaker!! 😁
 
