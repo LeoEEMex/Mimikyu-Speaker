@@ -187,24 +187,52 @@ Place M10 threaded inserts in these holes: <br>
 <img width="300" height="200" alt="front pov" src="https://github.com/user-attachments/assets/8a020a26-618e-4a84-9628-d1636a334673" /> <br>
 
 
-### Power supply
-1. Grab the power supply and the back part as well as the back lid.
-<img width="300" height="200" alt="back part" src="https://github.com/user-attachments/assets/e830c611-edaf-4eaa-810c-94a8c3414edc" /> <br>
-<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/e05b4d2a-56e7-414c-9106-776aa95b26aa" /> <br>
-<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/7b491a88-85e6-4500-add2-98f423a10e5b" /> <br> 
-
-2. 
-3. 
-
 ### Switch
+1. Grab the switch and the back part of mimikyu. <br>
+<img width="300" height="200" alt="switch" src="https://github.com/user-attachments/assets/26200825-9671-4924-92f7-05d8f9e3f357" /><br>
+<img width="300" height="200" alt="back of mimikyu" src="https://github.com/user-attachments/assets/eb69fb68-2973-4b2b-a879-9c4e1dd4958a" /><br>
+2. Insert the switch at the opening:<br>
+<img width="300" height="200" alt="switch opening" src="https://github.com/user-attachments/assets/5c25e778-fd4b-4883-a542-066e1828a222" /><br>
+3. Use epoxy or glue to fix the switch on it's place. <br>
+<img width="300" height="200" alt="back with switch" src="https://github.com/user-attachments/assets/f6efeef3-75f1-4b7a-b032-3b30454506aa" /><br>
 
 ### TPA3255
+1. Grab the TPA3255 and the back part of mimikyu as well as 4 M3 screws (8mm long).<br>
+<img width="300" height="200" alt="back of mimikyu" src="https://github.com/user-attachments/assets/af349c4f-dad3-4d63-b39d-6674712a307a" /><br>
+<img width="300" height="200" alt="TPA3255" src="https://github.com/user-attachments/assets/780c4d35-14fe-4c09-8513-b8b1139df458" /><br>
+2. Place the TPA3255 at the head (orientate it so the cables fit better) and screw it in. <br>
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/6535d186-4a6a-4229-91f2-89f285e89f32" /><br>
+3. This is how it should look like: <br>
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/bf2d4712-3ef7-4a26-8fed-b9a6c012b35f" /><br>
 
 ### PCB 
-
-### Speaker
+1. Grab the bottom lid, the PCB, and 4 M10 screws.
+<img width="300" height="200" alt="PCB" src="https://github.com/user-attachments/assets/f5f211ff-29bd-4729-bf3d-46c0203360fb" /> <br>
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/d05b3000-a7f6-433b-932d-58adc26578ff" /> <br>
+3. Place the PCB on the bottom lid like this: 
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/07f959cb-34c1-4e92-90e5-b367ceec0d00" /> <br>
+4. Screw it in. <br>
 
 ### LED's
+**Instructions will be added later when parts arrive since there is no CAD for the LEDs**
+
+### Make sure all cables go all the way down to floor level, if easier, cables can be labeled using tape or other stickers.
+
+# Putting everything together
+
+### Putting together front and back section
+1. Grab
+
+<!--Place this section after the instructionson putting front and back together
+### Power supply
+1. Grab the power supply and the back part as well as the back lid. <br>
+<img width="300" height="200" alt="back part od mimikyu" src="https://github.com/user-attachments/assets/65ca17a8-7ea7-4a02-bfba-e7a5b25a5c36" /> <br>
+<img width="300" height="200" alt="power supply" src="https://github.com/user-attachments/assets/e05b4d2a-56e7-414c-9106-776aa95b26aa" /> <br>
+<img width="300" height="200" alt="lid" src="https://github.com/user-attachments/assets/7b491a88-85e6-4500-add2-98f423a10e5b" /> <br> 
+2. Put the power supply inside the back part:
+<img width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/5373dbce-d674-4bd3-a396-0249dccc7e79" /> <br>
+3. Grab the lid and put epoxy to fix it to the back. This is how it should look like:
+-->
 
 
 
